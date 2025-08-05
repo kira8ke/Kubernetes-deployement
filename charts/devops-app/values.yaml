@@ -1,0 +1,7 @@
+replicaCount: 2
+image:
+  repository: k8s-node-app
+  pullPolicy: IfNotPresent
+service:
+  type: ClusterIP
+  port: 80
